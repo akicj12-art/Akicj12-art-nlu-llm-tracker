@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "27 Dec 2026, 10:12 AM IST",
+  "last_updated_ist": "27 Dec 2026, 02:58 PM IST",
   "universities": {
     "nlujaa": {
       "name": "NLUJAA Assam (Guwahati)",
@@ -102,100 +102,12 @@
     "hpnlu": {
       "name": "HPNLU Shimla",
       "portal": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-      "status": "ok",
-      "errors": [],
-      "notices": [
-        {
-          "title": "Course Outline & Teaching Plan B.A. LL.B. B.B.A. LL.B. LL.M. MBA",
-          "link": "https://www.hpnlu.ac.in/page.aspx?page=7",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "CPGLS for LL.M. Programme",
-          "link": "https://www.hpnlu.ac.in/page.aspx?page=89",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "CLAT Admission",
-          "link": "https://www.hpnlu.ac.in/clat-admission.aspx",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "CLAT Admission Inquiry Number - 7018321505, 8219512604",
-          "link": "https://www.hpnlu.ac.in/clat-admission.aspx",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "Closure of Admission for the Fresh Batches (B.A./B.B.A. LL.B. and LL.M.). Academic Session 2026-27 Uploaded on 05-Oct-2026",
-          "link": "https://www.hpnlu.ac.in/PDF/b8330381-c944-4738-a66b-413156b7f600.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "Closure of Admission for the Fresh Batches (B.A./B.B.A. LL.B. and LL.M.). Academic Session 2026-27",
-          "link": "https://www.hpnlu.ac.in/PDF/b8330381-c944-4738-a66b-413156b7f600.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "TENTH MERIT LIST OF VACANT SEATS (UG PROGRAMME) Uploaded on 10-Sep-2026",
-          "link": "https://www.hpnlu.ac.in/PDF/b90534d8-1b11-4bc0-8406-0c1cca9ff3a8.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "TENTH MERIT LIST OF VACANT SEATS (UG PROGRAMME)",
-          "link": "https://www.hpnlu.ac.in/PDF/b90534d8-1b11-4bc0-8406-0c1cca9ff3a8.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "NINTH MERIT LIST OF VACANT SEATS (UG PROGRAMME) Uploaded on 03-Sep-2026",
-          "link": "https://www.hpnlu.ac.in/PDF/c800c152-19e5-4c70-b7f3-77d5cf722b4e.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "NINTH MERIT LIST OF VACANT SEATS (UG PROGRAMME)",
-          "link": "https://www.hpnlu.ac.in/PDF/c800c152-19e5-4c70-b7f3-77d5cf722b4e.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "EXTENSION OF UNDERGRADUATE ADMISSION DATE FOR THE ACADEMIC SESSION 2026-27 Uploaded on 03-Sep-2026",
-          "link": "https://www.hpnlu.ac.in/PDF/9bec1559-6574-4597-beb1-ae19b51ceefb.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "EXTENSION OF UNDERGRADUATE ADMISSION DATE FOR THE ACADEMIC SESSION 2026-27",
-          "link": "https://www.hpnlu.ac.in/PDF/9bec1559-6574-4597-beb1-ae19b51ceefb.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "SIXTH MERIT LIST (LL.M.) OF VACANT SEATS Uploaded on 25-Aug-2026",
-          "link": "https://www.hpnlu.ac.in/PDF/41c0827c-2aa0-427a-814b-1018c8a83b3b.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "SIXTH MERIT LIST (LL.M.) OF VACANT SEATS",
-          "link": "https://www.hpnlu.ac.in/PDF/41c0827c-2aa0-427a-814b-1018c8a83b3b.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "EIGHTH MERIT LIST OF VACANT SEATS (UG PROGRAMME) Uploaded on 24-Aug-2026",
-          "link": "https://www.hpnlu.ac.in/PDF/e65b7ea5-98b6-4367-ab7f-c8666a685e56.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        }
-      ]
+      "status": "error",
+      "errors": [
+        "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9: All TLS/SSL profiles blocked or timed out for https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
+        "https://www.hpnlu.ac.in/: All TLS/SSL profiles blocked or timed out for https://www.hpnlu.ac.in/"
+      ],
+      "notices": []
     },
     "iiuler": {
       "name": "IIULER Goa",
