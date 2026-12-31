@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "31 Dec 2026, 10:17 AM IST",
+  "last_updated_ist": "31 Dec 2026, 03:13 PM IST",
   "universities": {
     "nlujaa": {
       "name": "NLUJAA Assam (Guwahati)",
@@ -124,6 +124,12 @@
           "is_new": false
         },
         {
+          "title": "ADMISSION NOTICE FOR THE PH.D. PROGRAMME IN VARIOUS DISCIPLINES (ACADEMIC SESSION 2026–27)",
+          "link": "https://www.hpnlu.ac.in/PDF/01ca7571-9f6e-4047-a015-005c880f19cf.pdf",
+          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
+          "is_new": true
+        },
+        {
           "title": "CLAT Admission Inquiry Number - 7018321505, 8219512604",
           "link": "https://www.hpnlu.ac.in/clat-admission.aspx",
           "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
@@ -186,12 +192,6 @@
         {
           "title": "SIXTH MERIT LIST (LL.M.) OF VACANT SEATS",
           "link": "https://www.hpnlu.ac.in/PDF/41c0827c-2aa0-427a-814b-1018c8a83b3b.pdf",
-          "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
-          "is_new": false
-        },
-        {
-          "title": "EIGHTH MERIT LIST OF VACANT SEATS (UG PROGRAMME) Uploaded on 24-Aug-2026",
-          "link": "https://www.hpnlu.ac.in/PDF/e65b7ea5-98b6-4367-ab7f-c8666a685e56.pdf",
           "source": "https://www.hpnlu.ac.in/clat-admission-link.aspx?ref-id=9",
           "is_new": false
         }
